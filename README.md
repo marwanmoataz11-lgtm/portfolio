@@ -1,17 +1,31 @@
-# Marwan's Portfolio
+# Marwan Moataz — The Magician
 
-A simple, responsive Arabic portfolio website, ready to publish with GitHub Pages.
+**Graphic Designer & Visual Creative**
 
-## Live site
+Transforming ideas into compelling visual experiences.
 
-Once the first deployment finishes, the site will be available at:
+[![Portfolio](https://img.shields.io/badge/View-Portfolio-0891B2?style=for-the-badge)](https://marwanmoataz11-lgtm.github.io/portfolio/)
 
-`https://marwanmoataz11-lgtm.github.io/portfolio/`
+[![Portfolio Preview](img/page01.jpg)](https://marwanmoataz11-lgtm.github.io/portfolio/)
 
-## Customize it
+## Creative Expertise
 
-Edit `index.html` to update your introduction, skills, projects, and GitHub profile link. The project cards are starter placeholders—replace their titles, descriptions, and links with your own work.
+- Branding & Visual Identity
+- Social Media Design
+- AI & Advertising
+- Visual Concepts
+- Print Design
 
-## Deployment
+## Explore My Work
 
-Every push to `main` runs the workflow in `.github/workflows/pages.yml` and publishes the site to GitHub Pages. In the repository settings, make sure **Settings → Pages → Build and deployment → Source** is set to **GitHub Actions** if it is not selected automatically.
+[Visit My Portfolio](https://marwanmoataz11-lgtm.github.io/portfolio/)
+
+## Let's Connect
+
+- [LinkedIn](https://www.linkedin.com/in/marawan-moataz-7a49bb14b)
+- [Behance](https://www.behance.net/marwanmoat9351)
+- [Email](mailto:marwanmoataz11@gmail.com)
+
+---
+
+© 2026 Marwan Moataz — The Magician.
