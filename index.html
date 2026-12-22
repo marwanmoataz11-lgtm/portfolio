@@ -224,7 +224,29 @@ for (const ch of CHAPTERS) {
   main.append(sec);
   const a = el("a", "", ch.label); a.href = "#" + ch.id; nav.append(a);
 }
+const cvDownloadLink = document.createElement("a");
 
+cvDownloadLink.href = "Marwan-Moataz-CV.pdf";
+cvDownloadLink.download = "Marwan-Moataz-CV.pdf";
+cvDownloadLink.textContent = "↓ Download CV";
+
+cvDownloadLink.style.cssText = `
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  padding: 10px 18px;
+  border: 1px solid #3fb8ff;
+  border-radius: 8px;
+  color: #3fb8ff;
+  background: rgba(63,184,255,0.08);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 0 15px rgba(63,184,255,0.2);
+  cursor: pointer;
+`;
+
+nav.append(cvDownloadLink);
 /* ---------- summoning intro ---------- */
 const summon = document.getElementById("summon");
 summon.querySelector(".circle").innerHTML = magicCircle(true) + GEMS.map((c, i) => `<i class="orb" style="--c:${c};--i:${i}"></i>`).join("");
